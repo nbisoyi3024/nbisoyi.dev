@@ -1,10 +1,10 @@
 ### 👋 Hi, I am Niharika Bisoyi
 
-**AI Engineer building production-deployed Generative AI and Machine Learning systems.**
+**AI/ML Engineer building production-deployed Generative AI and Machine Learning systems.**
 
- Currently looking for **entry-level AI/ML/GenAI Engineer roles** in Toronto/GTA
+ Currently looking for **entry-level AI/GenAI Engineer roles** in Toronto/GTA
  Ask me about LangChain, RAG, multi-agent systems, FastAPI, or ML pipelines
- Reach me: niharikabisoyi28@gmail.com
+ Reach me: nbisoyi.dev@gmail.com
 
 ---
 
